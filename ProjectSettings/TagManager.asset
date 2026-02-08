@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - spike
+  - Boss
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - ground
+  - Water
+  - UI
+  - grass
+  - caveBack
+  - temp1
+  - temp2
+  - player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: caveBack0
+    uniqueID: 4241678171
+    locked: 0
+  - name: caveBack1
+    uniqueID: 4097761565
+    locked: 0
+  - name: caveBack2
+    uniqueID: 1418130803
+    locked: 0
+  - name: caveBack3
+    uniqueID: 617999437
+    locked: 0
+  - name: caveBack4
+    uniqueID: 2683268267
+    locked: 0
+  - name: ground
+    uniqueID: 1324601947
+    locked: 0
+  - name: temp1
+    uniqueID: 769946181
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: grass
+    uniqueID: 2915274465
+    locked: 0
+  - name: temp2
+    uniqueID: 591924549
+    locked: 0
+  - name: player
+    uniqueID: 3477355371
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - ground
+  - caveBack
+  - player

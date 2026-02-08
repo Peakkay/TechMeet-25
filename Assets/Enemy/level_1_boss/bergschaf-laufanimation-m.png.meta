@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 615e41f611d9e754b922f2ce96e351fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -701957534399995681
+    second: bergschaf-laufanimation-m_0
+  - first:
+      213: 7985373569903248215
+    second: bergschaf-laufanimation-m_1
+  - first:
+      213: 375047136100007479
+    second: bergschaf-laufanimation-m_2
+  - first:
+      213: 2694210974460232529
+    second: bergschaf-laufanimation-m_3
+  - first:
+      213: -626392143890544201
+    second: bergschaf-laufanimation-m_4
+  - first:
+      213: 5386598786021478710
+    second: bergschaf-laufanimation-m_5
+  - first:
+      213: -5186326023398833634
+    second: bergschaf-laufanimation-m_6
+  - first:
+      213: 7534925576987093740
+    second: bergschaf-laufanimation-m_7
+  - first:
+      213: -5103312570856741418
+    second: bergschaf-laufanimation-m_8
+  - first:
+      213: 3070729969186460603
+    second: bergschaf-laufanimation-m_9
+  - first:
+      213: -7444267024050252098
+    second: bergschaf-laufanimation-m_10
+  - first:
+      213: -1566396876108739450
+    second: bergschaf-laufanimation-m_11
+  - first:
+      213: -568847563212521915
+    second: bergschaf-laufanimation-m_12
+  - first:
+      213: -5453274705556290296
+    second: bergschaf-laufanimation-m_13
+  - first:
+      213: -5274524671070697118
+    second: bergschaf-laufanimation-m_14
+  - first:
+      213: 2004469198418767854
+    second: bergschaf-laufanimation-m_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 195
+        width: 22
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0eda277552246f0800000000000000
+      internalID: -701957534399995681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 196
+        width: 23
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75340e814feb1de60800000000000000
+      internalID: 7985373569903248215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 195
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73eb449126f643500800000000000000
+      internalID: 375047136100007479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 196
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15349a25b92c36520800000000000000
+      internalID: 2694210974460232529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 134
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b90f45f9ab9e47f0800000000000000
+      internalID: -626392143890544201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 134
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6315c547e0b01ca40800000000000000
+      internalID: 5386598786021478710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_6
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 134
+        width: 58
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12c2f5c5f77608b0800000000000000
+      internalID: -5186326023398833634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 134
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea2259f3ee619860800000000000000
+      internalID: 7534925576987093740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 73
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d56c4c51446d29b0800000000000000
+      internalID: -5103312570856741418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 73
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3518633ac6d9a20800000000000000
+      internalID: 3070729969186460603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 73
+        width: 58
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb694524596a0b890800000000000000
+      internalID: -7444267024050252098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_11
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 73
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cc14e175a034ae0800000000000000
+      internalID: -1566396876108739450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_12
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 5
+        width: 21
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54efe57b72c0b18f0800000000000000
+      internalID: -568847563212521915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_13
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 5
+        width: 22
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805c1b84c831254b0800000000000000
+      internalID: -5453274705556290296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_14
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 6
+        width: 22
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2690ccdd1cf1dc6b0800000000000000
+      internalID: -5274524671070697118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bergschaf-laufanimation-m_15
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 5
+        width: 22
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef66f6ad1e41db10800000000000000
+      internalID: 2004469198418767854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bergschaf-laufanimation-m_0: -701957534399995681
+      bergschaf-laufanimation-m_1: 7985373569903248215
+      bergschaf-laufanimation-m_10: -7444267024050252098
+      bergschaf-laufanimation-m_11: -1566396876108739450
+      bergschaf-laufanimation-m_12: -568847563212521915
+      bergschaf-laufanimation-m_13: -5453274705556290296
+      bergschaf-laufanimation-m_14: -5274524671070697118
+      bergschaf-laufanimation-m_15: 2004469198418767854
+      bergschaf-laufanimation-m_2: 375047136100007479
+      bergschaf-laufanimation-m_3: 2694210974460232529
+      bergschaf-laufanimation-m_4: -626392143890544201
+      bergschaf-laufanimation-m_5: 5386598786021478710
+      bergschaf-laufanimation-m_6: -5186326023398833634
+      bergschaf-laufanimation-m_7: 7534925576987093740
+      bergschaf-laufanimation-m_8: -5103312570856741418
+      bergschaf-laufanimation-m_9: 3070729969186460603
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
